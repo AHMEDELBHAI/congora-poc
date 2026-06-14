@@ -1,0 +1,6 @@
+[submodule "tenant-congora-frontend"]
+	path = tenant-congora-frontend
+	url = https://github.com/AHMEDELBHAI/congora-frontend-poc.git
+[submodule "tenant-congora-backend"]
+	path = tenant-congora-backend
+	url = https://github.com/AHMEDELBHAI/congora-backend-poc.git
